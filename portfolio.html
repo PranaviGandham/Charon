@@ -1,0 +1,120 @@
+<html>
+    <head>
+        <title> web dev 1st day-portfolio</title>
+        <style>
+            body{
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #f5f5f5;
+            }
+            /*header*/
+            #header 
+             {
+                background-color: orchid;
+                width:100%;
+                color:white;
+                height: 100px;
+                border-bottom: 2px solid brown;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                position: sticky;
+                top: 0;
+                z-index: 1000;          
+             }
+            #header a
+             {
+                color:black;
+                text-decoration: none;
+                font-size:24px;
+                font-weight: bold;
+             }
+            #header a:hover{ color:aqua;}
+            #header li{list-style-type: none;}
+            #header ul
+             {
+                display: flex;
+                width: 50%;
+                justify-content: space-around;
+                align-items: center;
+                margin: 0;
+                padding: 0;
+             }
+            #header img{
+                width: 100px;
+                height: 100px;
+                border-radius: 50%;
+                object-fit: cover;
+                }
+            /*sections*/
+            section{
+                width: 100%;
+                min-height: 700px;
+                border: 2px solid black;
+                padding-top: 120px;
+                box-sizing: border-box;
+                padding-left: 20px;
+                background-color: white;
+            }
+            #about{
+                background-color: #e4f9f5;
+            }
+            #skills{
+                background-color:#ffe8d6;
+            }
+            #projects{
+                background-color: #f0efeb;
+            }
+            #contact{
+                background-color:#7de3a6;
+            }
+            /*section Titles*/
+            h2{
+                font-size: 36px;
+                color: brown;
+                margin-bottom: 20px;
+            }
+            p{
+                font-size: 18px;
+                color: #333;
+                max-width: 800px;
+            }
+        </style>     
+    </head>
+    <body>
+        <div id="header">
+            <img src="./pic/portfolio.jpg" alt="profile Image">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#projects">projects</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </div>
+        <section id="about">
+            <h2>About me</h2>
+            <p>Hello! I am a passionate web developer excited about building responsive and dynamic websites.<br> 
+                I love learning new technologies and creating beautiful,functional designs.</p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>✔️HTML,CSS,JavaScript<br>
+            ✔️ReactJS,NodeJS<br>
+        ✔️Responsive Web Design<br>
+    ✔️problem solving and Debugging Skills</p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <p><strong>•Portfolio Website</strong>-A personal portfolio to showcase my skills.<br>
+            <strong>•Todo App</strong>-A simple and clean task manager.<br>
+            <strong>•Weather App</strong>-Fetches real-time weather data using APIs.<br>
+        <strong>•Restaurant Website</strong>-A full stack website for a restaurant. </p>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <P>📧Email:gandhampranavi@gmail.com<br>
+            📞Phone:+91-8008504516<br>
+        📌Location:khammam,India.</P>
+        </section>
+    </body>
+</html>
